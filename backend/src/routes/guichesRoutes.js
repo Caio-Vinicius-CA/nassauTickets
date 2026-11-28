@@ -4,9 +4,8 @@ const { authMiddleware, gestorMiddleware } = require('../middlewares/authMiddlew
 
 const router = express.Router();
 
-router.use(authMiddleware, gestorMiddleware);
-router.get('/', guichesController.listar);
-router.post('/', guichesController.criar);
-router.patch('/:id', guichesController.atualizar);
+router.get('/', authMiddleware, guichesController.listar);
+router.post('/', authMiddleware, gestorMiddleware, guichesController.criar);
+router.patch('/:id', authMiddleware, gestorMiddleware, guichesController.atualizar);
 
 module.exports = router;
