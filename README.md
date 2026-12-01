@@ -8,13 +8,13 @@ Consolidar práticas de engenharia de software, controle de versão com Git/GitH
 
 ## Tecnologias Utilizadas
 
-- **Frontend:** React, Vite, TypeScript / JavaScript e Web Speech API
+- **Frontend:** React, Vite, JavaScript (JSX) e Web Speech API
 - **Backend:** Node.js com Express
 - **Banco de Dados:** MySQL
 - **Versionamento:** Git e GitHub (fluxo `dev` -> `main`)
 
 ### Justificativa Técnica da Stack
-A stack **Node.js(Express) + React + MySQL** foi escolhida pela unificação da linguagem JavaScript/TypeScript entre cliente e servidor, facilidade de manipulação de APIs REST em formato JSON e suporte robusto do MySQL a transações ACID com bloqueio de linha (`SELECT ... FOR UPDATE`), essencial para evitar condições de corrida quando múltiplos atendentes chamam a próxima senha simultaneamente.
+A stack **Node.js(Express) + React + MySQL** foi escolhida pela unificação da linguagem JavaScript entre cliente e servidor, facilidade de manipulação de APIs REST em formato JSON e suporte robusto do MySQL a transações ACID com bloqueio de linha (`SELECT ... FOR UPDATE`), essencial para evitar condições de corrida quando múltiplos atendentes chamam a próxima senha simultaneamente.
 
 ## Arquitetura e Visão Geral
 
@@ -45,8 +45,11 @@ O sistema opera com três agentes principais:
 - MySQL 8.0+ (ou XAMPP/MySQL Server local)
 
 ### 1. Banco de Dados
-1. Crie um banco de dados chamado `nassautickets` no MySQL 8.0.
-2. Execute o script SQL localizado em `backend/database/schema.sql`.
+Configure um servidor MySQL acessível pelas credenciais do arquivo `.env`.
+O backend aplica automaticamente `backend/database/schema.sql` na primeira inicialização, criando o banco `nassautickets`, as tabelas e os dados padrão quando necessário.
+Também é possível aplicar o schema manualmente antes de iniciar o backend:
+
+    mysql -u root -p < backend/database/schema.sql
 
 ### 2. Backend
     cd backend
@@ -54,12 +57,23 @@ O sistema opera com três agentes principais:
     Copy-Item .env.example .env
     npm run dev
 
+A API inicia em `http://localhost:3000` por padrão. Para conferir o status, acesse `http://localhost:3000/api/health`.
+
 ### 3. Frontend
     cd frontend
     npm install
     npm run dev
 
 Acesse a aplicação no navegador pelo endereço exibido no terminal (geralmente `http://localhost:5173`).
+
+### Usuários de teste
+
+| Perfil | Login | Senha |
+| :--- | :--- | :--- |
+| Gestor | `gestor` | `123456` |
+| Atendente | `atendente1` | `123456` |
+
+As credenciais padrão são criadas ou restauradas pelo backend durante a inicialização.
 
 ## Fluxo de Branches
 
@@ -70,4 +84,4 @@ Acesse a aplicação no navegador pelo endereço exibido no terminal (geralmente
 
 | Nome | Matrícula | Papel |
 | :--- | :--- | :--- |
-| Caio Vinícius Cordeiro do Amaral | 24010151 | Scrum Master, Documentador, Desenvolvedor, Testador 
+| Caio Vinícius Cordeiro do Amaral | 24010151 | Scrum Master, Documentador, Desenvolvedor, Testador |
