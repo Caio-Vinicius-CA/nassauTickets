@@ -1,4 +1,4 @@
-﻿# Arquitetura de Telas e Wireframes — nassauTickets
+﻿# Arquitetura de Telas e Wireframes — NassauTickets
 
 ## 1. Totem de Autoatendimento (`/totem`)
 - Cabeçalho com logo do laboratório e relógio/expediente (`07:00 - 17:00`).

@@ -1,4 +1,4 @@
-﻿# Modelo Entidade-Relacionamento (MER) — nassauTickets
+# Modelo Entidade-Relacionamento (MER) — NassauTickets
 
 ## Diagrama ER
 

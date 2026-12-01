@@ -1,4 +1,4 @@
-﻿# Identidade Visual — nassauTickets
+﻿# Identidade Visual — NassauTickets
 
 ## Paleta de Cores (Alto Contraste e Acessibilidade)
 - **Azul Institucional Primário:** `#003366` (Cabeçalhos, botões principais e identidade laboratorial)

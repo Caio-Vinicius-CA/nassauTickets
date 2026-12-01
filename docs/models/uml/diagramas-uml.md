@@ -1,4 +1,4 @@
-﻿# Diagramas UML — nassauTickets
+# Diagramas UML — NassauTickets
 
 ## 1. Diagrama de Máquina de Estados da Senha
 

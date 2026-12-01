@@ -1,4 +1,4 @@
-﻿# Especificação de Requisitos e Regras de Negócio — nassauTickets
+# Especificação de Requisitos e Regras de Negócio — NassauTickets
 
 ## 1. Agentes do Sistema
 - **AC (Agente Cliente):** Interage anonimamente com o totem para retirada de senhas e acompanha o painel de chamadas.

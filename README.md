@@ -1,4 +1,4 @@
-﻿# nassauTickets
+# NassauTickets
 
 Sistema de Controle de Atendimento e Gestão de Filas desenvolvido para um Laboratório de Análises Clínicas, contemplando emissão de senhas via totem, painel de chamadas com síntese de voz, terminal de atendimento e relatórios gerenciais e de auditoria.
 

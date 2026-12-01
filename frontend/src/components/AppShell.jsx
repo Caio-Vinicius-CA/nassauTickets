@@ -4,9 +4,9 @@ export default function AppShell({ children, usuario, onLogout }) {
   return (
     <div className="app-shell">
       <header className="site-header">
-        <Link className="brand" to="/" aria-label="nassauTickets — página inicial">
+        <Link className="brand" to="/" aria-label="NassauTickets — página inicial">
           <span className="brand-mark" aria-hidden="true">N</span>
-          <span><strong>nassauTickets</strong><small>Atendimento laboratorial</small></span>
+          <span><strong>NassauTickets</strong><small>Atendimento laboratorial</small></span>
         </Link>
         <nav className="main-nav" aria-label="Navegação principal">
           <NavLink to="/totem">Totem (Cliente)</NavLink>
